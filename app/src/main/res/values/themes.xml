@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ThiefDetector" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorOnPrimary">@color/primaryTextColor</item>
+        <item name="colorPrimaryContainer">@color/primaryLightColor</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="colorOnSecondary">@color/secondaryTextColor</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/primaryDarkColor</item>
+        <!-- Background color -->
+        <item name="android:windowBackground">@color/backgroundColor</item>
+    </style>
+
+    <!-- Splash Screen theme with Black Background -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <!-- Your Logo -->
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <!-- Black Background Color -->
+        <item name="windowSplashScreenBackground">@android:color/black</item>
+        <!-- Main theme to switch to after animation -->
+        <item name="postSplashScreenTheme">@style/Theme.ThiefDetector</item>
+    </style>
+</resources>
